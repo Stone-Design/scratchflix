@@ -2,7 +2,7 @@
    it is replaced every time the sync runs. To tweak projects, use
    projects.js; for sync settings, use scratch.config.js. */
 const SCRATCH_DATA = {
-  "syncedAt": "2026-11-22T11:29:26.458Z",
+  "syncedAt": "2026-11-27T12:26:49.402Z",
   "username": "BearB2021",
   "rows": [
     {
@@ -488,8 +488,8 @@ const SCRATCH_DATA = {
     },
     "1366791136": {
       "title": "OTIS Gen 2 Scenic Lifts At House Of Fraser Scratch Shopping Mall",
-      "instructions": "Credit To jc401400 For The Orignal Project\nCredit To Jon5432 Also For The Original Project",
-      "notes": "On The Stuck Sign If You Don't Understand SSM Is Scratch Shopping Mall, The Floors Are In This Lift\nP1 And P2 Are Lower Car Park Levels, (Not The Old Former Basement Car Park) LG,G,1,2 Are Sales Levels\n3 Is Upper Car Park, R Is Rooftop Car Park",
+      "instructions": "On The Stuck Sign If You Don't Understand SSM Is Scratch Shopping Mall, The Floors Are In This Lift\nP1 And P2 Are Lower Car Park Levels, (Not The Old Former Basement Car Park) LG,G,1,2 Are Sales Levels\n3 Is Upper Car Park, R Is Rooftop Car Park",
+      "notes": "Credit To jc401400 For The Original Project\nCredit To Jon5432 For Also The Original Project",
       "thumbnail": "https://cdn2.scratch.mit.edu/get_image/project/1366791136_480x360.png",
       "author": "",
       "shared": "2026-08-05T15:39:31.000Z"
