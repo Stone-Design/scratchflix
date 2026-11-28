@@ -2,13 +2,14 @@
    it is replaced every time the sync runs. To tweak projects, use
    projects.js; for sync settings, use scratch.config.js. */
 const SCRATCH_DATA = {
-  "syncedAt": "2026-11-27T12:26:49.402Z",
+  "syncedAt": "2026-11-28T11:51:31.654Z",
   "username": "BearB2021",
   "rows": [
     {
       "name": "New Releases",
       "source": "newest",
       "projectIds": [
+        "1445242439",
         "1442923288",
         "1441863907",
         "1440150839",
@@ -17,8 +18,7 @@ const SCRATCH_DATA = {
         "1438531147",
         "1398106334",
         "1397299327",
-        "1395598364",
-        "1395291060"
+        "1395598364"
       ]
     },
     {
@@ -41,6 +41,7 @@ const SCRATCH_DATA = {
       "name": "All Projects",
       "source": "all",
       "projectIds": [
+        "1445242439",
         "1442923288",
         "1441863907",
         "1440150839",
@@ -1061,6 +1062,14 @@ const SCRATCH_DATA = {
       "thumbnail": "https://cdn2.scratch.mit.edu/get_image/project/1442923288_480x360.png",
       "author": "",
       "shared": "2026-11-21T17:21:13.000Z"
+    },
+    "1445242439": {
+      "title": "Otis Lift At Scratch Shopping Mall (South End Side Lift)",
+      "instructions": "This Is The Lift At Scratch Shopping Mall (South End) It Is A Otis Lift With Lester Controls, LG Is Lower Mall, G Is Upper Mall, 1 Is Food Court",
+      "notes": "Credit To amana127-313 For The Original Project\nCredit To Jon5432 For Also The Original Project",
+      "thumbnail": "https://cdn2.scratch.mit.edu/get_image/project/1445242439_480x360.png",
+      "author": "",
+      "shared": "2026-11-27T17:56:17.000Z"
     }
   }
 };
