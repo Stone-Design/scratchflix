@@ -2,13 +2,14 @@
    it is replaced every time the sync runs. To tweak projects, use
    projects.js; for sync settings, use scratch.config.js. */
 const SCRATCH_DATA = {
-  "syncedAt": "2026-11-28T11:51:31.654Z",
+  "syncedAt": "2026-12-04T04:21:47.506Z",
   "username": "BearB2021",
   "rows": [
     {
       "name": "New Releases",
       "source": "newest",
       "projectIds": [
+        "1447569163",
         "1445242439",
         "1442923288",
         "1441863907",
@@ -17,8 +18,7 @@ const SCRATCH_DATA = {
         "1439001812",
         "1438531147",
         "1398106334",
-        "1397299327",
-        "1395598364"
+        "1397299327"
       ]
     },
     {
@@ -41,6 +41,7 @@ const SCRATCH_DATA = {
       "name": "All Projects",
       "source": "all",
       "projectIds": [
+        "1447569163",
         "1445242439",
         "1442923288",
         "1441863907",
@@ -561,7 +562,7 @@ const SCRATCH_DATA = {
     },
     "1369400238": {
       "title": "Grotty Otis Lift At Sainsbury's Scratch Shopping Mall",
-      "instructions": "This Lift Is A Otis Lift Which Is Grotty Because Of The Graffiti On The Doors And Cab, Anyways The Floors In This Lift Are\nG Grocery, TU And Starbucks\n1 Is Home, Toys, Argos\n2 Is Car Park",
+      "instructions": "This Lift Is A Otis Lift Which Is Very Grotty Because Of The Vandalism On The Doors And Cab, Anyways The Floors In This Lift Are\nG Grocery, TU And Starbucks\n1 Is Home, Toys, Argos\n2 Is Car Park (Now Closed)",
       "notes": "Credit To Jon5432 For The Original Project",
       "thumbnail": "https://cdn2.scratch.mit.edu/get_image/project/1369400238_480x360.png",
       "author": "",
@@ -600,7 +601,7 @@ const SCRATCH_DATA = {
       "shared": "2026-08-21T08:11:23.000Z"
     },
     "1374548976": {
-      "title": "Schindler Miconic Lift Modded By Generic Lift At NCP Car Park Near Scratch Shopping Mall",
+      "title": "80s Schindler Miconic Lift Modded By Generic Lift At NCP Car Park Near Scratch Shopping Mall",
       "instructions": "This Is To Lift At NCP Car Park Near Scratch Shopping Mall, It Is A Generic Lift With Stentorgate Logic And Indicator, There Used To Be 1984 Schindler Miconic Lifts But They Been Modded In 2015, The Original Landing Indicators Are Still There",
       "notes": "Credit To greenleaves360 For The Original Project\nCredit To numberboy9 For Also The Original Project",
       "thumbnail": "https://cdn2.scratch.mit.edu/get_image/project/1374548976_480x360.png",
@@ -1070,6 +1071,14 @@ const SCRATCH_DATA = {
       "thumbnail": "https://cdn2.scratch.mit.edu/get_image/project/1445242439_480x360.png",
       "author": "",
       "shared": "2026-11-27T17:56:17.000Z"
+    },
+    "1447569163": {
+      "title": "Very Strange Temple LIfts At The Range ScratchTown Retail Park",
+      "instructions": "This Is The LIft At The Range ScratchTown Retail Park, It Is A Temple Lifts With Drucegrove Logic And A Digital Advanced Dot Matrix Indicator",
+      "notes": "Credit To Abr4065_Spammm For The Original Project",
+      "thumbnail": "https://cdn2.scratch.mit.edu/get_image/project/1447569163_480x360.png",
+      "author": "",
+      "shared": "2026-12-03T17:31:28.000Z"
     }
   }
 };
