@@ -2,13 +2,14 @@
    it is replaced every time the sync runs. To tweak projects, use
    projects.js; for sync settings, use scratch.config.js. */
 const SCRATCH_DATA = {
-  "syncedAt": "2026-12-05T12:00:25.634Z",
+  "syncedAt": "2026-12-07T13:33:15.068Z",
   "username": "BearB2021",
   "rows": [
     {
       "name": "New Releases",
       "source": "newest",
       "projectIds": [
+        "1448714611",
         "1447966943",
         "1447569163",
         "1445242439",
@@ -17,8 +18,7 @@ const SCRATCH_DATA = {
         "1440150839",
         "1439911888",
         "1439001812",
-        "1438531147",
-        "1398106334"
+        "1438531147"
       ]
     },
     {
@@ -41,6 +41,7 @@ const SCRATCH_DATA = {
       "name": "All Projects",
       "source": "all",
       "projectIds": [
+        "1448714611",
         "1447966943",
         "1447569163",
         "1445242439",
@@ -995,8 +996,8 @@ const SCRATCH_DATA = {
     },
     "1395598364": {
       "title": "Come Dine With Me Logo Concepts",
-      "instructions": "This Is The Come Dine With Me Logo Concepts I Made With Copilot (Microsoft AI) What Do You Guys Think, Let Me Know In The Comments Down Below",
-      "notes": "If You Want To Use The Images, Please Ask Premisson From Me",
+      "instructions": "This Is The Come Dine With Me Logo Concepts I Made With Copliot AI What Do You Guys Think, Let Me Know In The Comments Down Below",
+      "notes": "If You Want To Use The Images, Please Ask Premisson From Me\nCredit To Copliot For The Images",
       "thumbnail": "https://cdn2.scratch.mit.edu/get_image/project/1395598364_480x360.png",
       "author": "",
       "shared": "2026-10-25T17:44:59.000Z"
@@ -1088,6 +1089,14 @@ const SCRATCH_DATA = {
       "thumbnail": "https://cdn2.scratch.mit.edu/get_image/project/1447966943_480x360.png",
       "author": "",
       "shared": "2026-12-04T16:07:55.000Z"
+    },
+    "1448714611": {
+      "title": "Celebrity Come Dine With Me Food Idents Concepts",
+      "instructions": "What If Celebrity Come Dine With Me Have Food Idents Like Couples Come Dine With Me And Come Dine With Me",
+      "notes": "Credit To Copliot For Images",
+      "thumbnail": "https://cdn2.scratch.mit.edu/get_image/project/1448714611_480x360.png",
+      "author": "",
+      "shared": "2026-12-07T12:59:29.000Z"
     }
   }
 };
