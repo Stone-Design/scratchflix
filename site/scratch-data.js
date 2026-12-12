@@ -2,14 +2,14 @@
    it is replaced every time the sync runs. To tweak projects, use
    projects.js; for sync settings, use scratch.config.js. */
 const SCRATCH_DATA = {
-  "syncedAt": "2026-12-07T13:33:15.068Z",
+  "syncedAt": "2026-12-12T18:19:13.300Z",
   "username": "BearB2021",
   "rows": [
     {
       "name": "New Releases",
       "source": "newest",
       "projectIds": [
-        "1448714611",
+        "1450665654",
         "1447966943",
         "1447569163",
         "1445242439",
@@ -41,7 +41,7 @@ const SCRATCH_DATA = {
       "name": "All Projects",
       "source": "all",
       "projectIds": [
-        "1448714611",
+        "1450665654",
         "1447966943",
         "1447569163",
         "1445242439",
@@ -1090,13 +1090,13 @@ const SCRATCH_DATA = {
       "author": "",
       "shared": "2026-12-04T16:07:55.000Z"
     },
-    "1448714611": {
-      "title": "Celebrity Come Dine With Me Food Idents Concepts",
-      "instructions": "What If Celebrity Come Dine With Me Have Food Idents Like Couples Come Dine With Me And Come Dine With Me",
-      "notes": "Credit To Copliot For Images",
-      "thumbnail": "https://cdn2.scratch.mit.edu/get_image/project/1448714611_480x360.png",
+    "1450665654": {
+      "title": "Otis Gen2 Modded By Otis With DAC At Homesense ScratchTown Retail Park",
+      "instructions": "This Is The Lift At Homesense ScratchTown Retail Park, It Used To Be A Otis Gen2 Installed In 2012 Then It Got Modded By Otis With Digital Advanced Logic \nFloor 0 & 1 Are Sales Levels, Floor 2 Is Staff Only",
+      "notes": "Credit To Jon5432 For The Original Project",
+      "thumbnail": "https://cdn2.scratch.mit.edu/get_image/project/1450665654_480x360.png",
       "author": "",
-      "shared": "2026-12-07T12:59:29.000Z"
+      "shared": "2026-12-12T09:23:09.000Z"
     }
   }
 };
