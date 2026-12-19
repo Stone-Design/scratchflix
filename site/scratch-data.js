@@ -2,13 +2,14 @@
    it is replaced every time the sync runs. To tweak projects, use
    projects.js; for sync settings, use scratch.config.js. */
 const SCRATCH_DATA = {
-  "syncedAt": "2026-12-12T18:19:13.300Z",
+  "syncedAt": "2026-12-19T09:16:32.120Z",
   "username": "BearB2021",
   "rows": [
     {
       "name": "New Releases",
       "source": "newest",
       "projectIds": [
+        "1452812354",
         "1450665654",
         "1447966943",
         "1447569163",
@@ -17,8 +18,7 @@ const SCRATCH_DATA = {
         "1441863907",
         "1440150839",
         "1439911888",
-        "1439001812",
-        "1438531147"
+        "1439001812"
       ]
     },
     {
@@ -41,6 +41,7 @@ const SCRATCH_DATA = {
       "name": "All Projects",
       "source": "all",
       "projectIds": [
+        "1452812354",
         "1450665654",
         "1447966943",
         "1447569163",
@@ -1097,6 +1098,14 @@ const SCRATCH_DATA = {
       "thumbnail": "https://cdn2.scratch.mit.edu/get_image/project/1450665654_480x360.png",
       "author": "",
       "shared": "2026-12-12T09:23:09.000Z"
+    },
+    "1452812354": {
+      "title": "Unknown Lift Modded By Stannah Side Lift At Sainsbury's Scratch Shopping Mall (Lift To Store Levels)",
+      "instructions": "This Is The Side Lift At Sainsbury's Scratch Shopping Mall, It Used To Be A Unknown Lift But It Got Modded By Stannah With Lester Controls, Floor B & G Are Sale Levels, Floor 1 Is Staff Only",
+      "notes": "Credit To Abr4065_Spammm For The Original Project\nCredit To Jon5462 For Also The Original Project",
+      "thumbnail": "https://cdn2.scratch.mit.edu/get_image/project/1452812354_480x360.png",
+      "author": "",
+      "shared": "2026-12-18T17:27:30.000Z"
     }
   }
 };
